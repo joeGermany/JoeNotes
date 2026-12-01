@@ -22,7 +22,7 @@ My network of collaborators (including for work in progress)!
 # Publications*
 <ol reversed>
 	<li><strong>J. Germany</strong>, M. Al Sayed, R. Dbouk, A. E. Mouawad, S. Najem. <em>A Hierarchy of Fast and Strong Signatures for Vertex Orbits</em>, submitted, 2026. <a href="https://arxiv.org/pdf/2611.12653">preprint</a></li>
-	<li>E. Abdo, <strong>J. Germany</strong>, Q. Lin. <em>Magnetically Forced Electroconvection on Bounded Domains</em>, submitted, 2026. <a href="https://drive.google.com/file/d/1pcsg1kH0qPvQF1hhz_hcIO_c1JbTMZz2/view?usp=sharing">preprint</a></li>
+	<li>E. Abdo, <strong>J. Germany</strong>, Q. Lin. <em>Magnetically Forced Electroconvection on Bounded Domains</em>, submitted, 2026. <a href="https://arxiv.org/pdf/2611.36119">preprint</a></li>
 	<li><strong>J. Germany</strong>, E. Abdo, J. Bakarji. <em>EML Trees are Universal Approximators</em>, submitted, 2026. <a href="https://arxiv.org/pdf/2606.23179">preprint</a></li>
 	<li>S. Riva, C. Introini, A. Cammi, D. Price, A. Yermakov, Y. Zhao, P. M. Wyder, J. Goldfeder, J. Williams, A. S. Rude, M. Tomasetto, <strong>J. Germany</strong>, J. Bakarji, G. Maierhofer, M. Cranmer, J. N. Kutz. <em>CTF4Nuclear: Common Task Framework for Nuclear Fission and Fusion Models</em>, submitted, 2026. <a href="https://arxiv.org/abs/2605.15549">preprint</a></li>
 	<li><strong>J. Germany</strong>, J. Bakarji, S. Najem. <em>Discovery of Symbolic Hamiltonian Expressions with Buckingham-Symplectic Networks</em>, submitted, 2026. <a href="https://arxiv.org/abs/2604.00576">preprint</a></li>
