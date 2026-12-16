@@ -20,6 +20,12 @@ My network of collaborators (including for work in progress)!
 **Navigate to the [[Collaborators and Acknowledgements]] page, where I explain the construction of the graph and include acknowledgements to the mentors that have impacted me the most.** 
 
 # Publications*
+<style>
+ol > li.starred::marker {
+    content: counter(list-item) "*. ";
+}
+</style>
+
 <ol reversed>
 	<li class="starred">R. Dbouk, <strong>J. Germany</strong>, A. E. Mouawad, S. Najem. <em>Probing the Symmetries of Strongly Regular Graphs and a Resolution of Two Conjectures of Babai</em>, 2026. <a href="https://arxiv.org/pdf/2612.24914">preprint</a></li>
 	<li class="starred">E. Abdo, L. Chai, <strong>J. Germany</strong>, R. Hu, X. Yang. <em>Periodic and Divergence-Free Neural Networks: Approximation Theory and Applications to Nonlocal PDEs</em>, submitted, 2026. <a href="https://arxiv.org/pdf/2612.23977">preprint</a></li>
