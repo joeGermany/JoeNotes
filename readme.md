@@ -27,7 +27,7 @@ ol[reversed] {
 
 @counter-style starred-decimal {
     system: extends decimal;
-    suffix: "\2002. ";
+    suffix: "\2005. ";
 }
 
 ol[reversed] > li.starred {
@@ -38,7 +38,7 @@ ol[reversed] > li.starred {
 ol[reversed] > li.starred::before {
     content: "*";
     position: absolute;
-    right: calc(100% + 1.1em);
+    right: calc(100% + 0.93em);
     top: 0.2em;
     font-size: 0.75em;
     line-height: 1;
