@@ -21,13 +21,27 @@ My network of collaborators (including for work in progress)!
 
 # Publications*
 <style>
+ol[reversed] {
+    padding-inline-start: 3rem;
+}
+
 @counter-style starred-decimal {
     system: extends decimal;
-    suffix: "*. ";
+    suffix: "\2002. ";
 }
 
 ol[reversed] > li.starred {
     list-style-type: starred-decimal;
+    position: relative;
+}
+
+ol[reversed] > li.starred::before {
+    content: "*";
+    position: absolute;
+    right: calc(100% + 0.8em);
+    top: 0.2em;
+    font-size: 0.75em;
+    line-height: 1;
 }
 </style>
 
