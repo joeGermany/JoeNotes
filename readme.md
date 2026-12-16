@@ -21,8 +21,13 @@ My network of collaborators (including for work in progress)!
 
 # Publications*
 <style>
-ol > li.starred::marker {
-    content: counter(list-item) "*. ";
+@counter-style starred-decimal {
+    system: extends decimal;
+    suffix: "*. ";
+}
+
+ol[reversed] > li.starred {
+    list-style-type: starred-decimal;
 }
 </style>
 
